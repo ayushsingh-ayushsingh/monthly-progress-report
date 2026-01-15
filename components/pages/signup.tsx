@@ -12,6 +12,7 @@ import { signInWithGithub, signInWithGoogle } from "@/lib/auth-client";
 import Link from "next/link";
 import { useState } from "react";
 import { ModeToggle } from "@/components/mode-toggle";
+import Image from "next/image";
 
 export default function LoginPage() {
     return (
@@ -113,7 +114,7 @@ export function SignUpForm({ className, ...props }: React.ComponentProps<"div">)
 
                     {/* Side image */}
                     <div className="bg-muted relative hidden md:block">
-                        <img
+                        <Image
                             src="/placeholder.jpg"
                             width={1000}
                             height={1000}
